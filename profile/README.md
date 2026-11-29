@@ -13,7 +13,7 @@
   <a href="https://docs.mixdive.com/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=header">Documentation</a> ·
   <a href="https://docs.mixdive.com/start/demo/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=header">Live demos</a> ·
   <a href="https://hub.docker.com/r/mixdive/mixdive">Docker Hub</a> ·
-  <a href="https://github.com/orgs/mixdive/projects/1">Roadmap</a>
+  <a href="https://mixdive.com/roadmap/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=header">Roadmap</a>
 </p>
 
 [![The Mixdive console: the events list, with every event a product sends, its counts and its unique users](https://mixdive.com/assets/video/hero-console-poster.webp)](https://mixdive.com/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=hero)
@@ -33,14 +33,14 @@ reason.
 
 **Nothing to define first.** Send an event and its report screen exists.
 Properties register themselves the first time they show up, so a new field
-becomes a breakdown you can look at instead of a ticket for somebody else.
+is one click from a breakdown instead of a ticket for somebody else.
 
 **One container and a MongoDB.** That is the whole architecture. No Kafka, no
 ClickHouse, no warehouse to feed. A small VM carries more than you would guess.
 
 **You don't need a data team.** The screens answer what a product person
-actually asks: which features get used, by whom, how often, and what people did
-before they stopped.
+actually asks: which events happen, who does them, how often, and what each
+person did.
 
 ## Try it in a minute
 
@@ -85,23 +85,22 @@ moves up the list.
 
 | Repository | What it is |
 |---|---|
+| [mixdive](https://github.com/mixdive/mixdive) | The Mixdive server and its console: one Go binary and one MongoDB. |
 | [mixdive-js](https://github.com/mixdive/mixdive-js) | The JavaScript SDKs: [`@mixdive/browser`](https://www.npmjs.com/package/@mixdive/browser) for any website, [`@mixdive/react`](https://www.npmjs.com/package/@mixdive/react) for React apps, [`@mixdive/next`](https://www.npmjs.com/package/@mixdive/next) for Next.js and [`@mixdive/node`](https://www.npmjs.com/package/@mixdive/node) for servers. |
 | [mixdive-go](https://github.com/mixdive/mixdive-go) | The Go SDK. Fire-and-forget, zero dependencies. |
 | [mixdive-gtm](https://github.com/mixdive/mixdive-gtm) | The Google Tag Manager tag template. |
 | [feedback-platform](https://github.com/mixdive/feedback-platform) | The Feedback Portal: open-source, self-hosted feedback with voting and a changelog. |
 | [mixdive-feedback-go](https://github.com/mixdive/mixdive-feedback-go) | The Feedback Portal's Go SDK, for signing your users into the portal. |
 
-The SDKs and the tag template are Apache-2.0. The Feedback Portal is MIT. The
-Mixdive server itself is a commercial product, free to run on your own
-servers, and its image is public on
-[Docker Hub](https://hub.docker.com/r/mixdive/mixdive).
+The Mixdive server is open source under the AGPL-3.0, and its image is on
+[Docker Hub](https://hub.docker.com/r/mixdive/mixdive). The SDKs and the tag
+template are Apache-2.0. The Feedback Portal is MIT.
 
 ## Follow along
 
-Mixdive is built in the open, and the board below is the one the work actually
-comes off.
+Mixdive is built in the open.
 
-- [Public roadmap](https://github.com/orgs/mixdive/projects/1)
+- [Roadmap](https://mixdive.com/roadmap/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=roadmap) on mixdive.com
 - [Devlog](https://mixdive.com/blog/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=devlog) on mixdive.com
 - [Email updates](https://buttondown.com/mixdive) when something ships
 - [@mixdive on X](https://x.com/mixdive) · [LinkedIn](https://www.linkedin.com/company/mixdive)
