@@ -12,12 +12,13 @@
   <a href="https://mixdive.com/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=header">Website</a> ·
   <a href="https://docs.mixdive.com/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=header">Documentation</a> ·
   <a href="https://github.com/mixdive/mixdive">Source code</a> ·
+  <a href="https://demo.mixdive.com/">Live demo</a> ·
   <a href="https://mixdive.com/roadmap/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=header">Roadmap</a>
 </p>
 
 [![An event's report in the Mixdive console: totals, daily trend, top customers, top products and a breakdown by payment method](https://raw.githubusercontent.com/mixdive/mixdive/main/docs/screenshots/event-report.webp)](https://mixdive.com/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=hero)
 
-<p align="center"><i>An event's report. Mixdive is free and open source, and you run it yourself: <a href="https://docs.mixdive.com/operate/install/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=hero">install it</a> or <a href="https://github.com/mixdive/mixdive">read the code</a>.</i></p>
+<p align="center"><i>An event's report. Mixdive is free and open source, and you run it yourself: <a href="https://docs.mixdive.com/operate/install/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=hero">install it</a>, <a href="https://github.com/mixdive/mixdive">read the code</a>, or <a href="https://demo.mixdive.com/">open the live demo</a> and click through a made-up store.</i></p>
 
 ## Insight or ownership? You shouldn't have to choose
 
@@ -47,6 +48,10 @@ actually asks: which events happen, who does them, how often, and what each
 person did.
 
 ## Get started
+
+Prefer to look before you install? [The live demo](https://demo.mixdive.com/)
+is a running Mixdive with an imaginary online store in it. Its sign-in form is
+already filled in, and nothing you change there is saved.
 
 One file starts everything: Mixdive, a MongoDB and a proxy that handles HTTPS.
 
