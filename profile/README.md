@@ -97,10 +97,9 @@ moves up the list.
 |---|---|
 | [mixdive](https://github.com/mixdive/mixdive) | The Mixdive server and its console. All of Mixdive is in this one repository. |
 | [mixdive-js](https://github.com/mixdive/mixdive-js) | The JavaScript SDKs: [`@mixdive/browser`](https://www.npmjs.com/package/@mixdive/browser) for any website, [`@mixdive/react`](https://www.npmjs.com/package/@mixdive/react) for React apps, [`@mixdive/next`](https://www.npmjs.com/package/@mixdive/next) for Next.js and [`@mixdive/node`](https://www.npmjs.com/package/@mixdive/node) for servers. |
-| [mixdive-go](https://github.com/mixdive/mixdive-go) | The Go SDK. Fire-and-forget, zero dependencies. |
+| [mixdive-go](https://github.com/mixdive/mixdive-go) | The Go SDK. Fire-and-forget, zero dependencies. It also signs your users in to your feedback portal. |
 | [mixdive-gtm](https://github.com/mixdive/mixdive-gtm) | The Google Tag Manager tag template. |
 | [feedback-platform](https://github.com/mixdive/feedback-platform) | The Feedback Portal: open-source, self-hosted feedback with voting and a changelog. |
-| [mixdive-feedback-go](https://github.com/mixdive/mixdive-feedback-go) | The Feedback Portal's Go SDK, for signing your users into the portal. |
 
 The Mixdive server is open source under the AGPL-3.0, and its image is on
 [Docker Hub](https://hub.docker.com/r/mixdive/mixdive). The SDKs and the tag
